@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane fx:id="tabPanePrincipal"
+         xmlns:fx="http://javafx.com/fxml"
+         fx:controller="org.uniquindio.edu.co.poo.parcial3.ViewController.DashboardController">
+
+    <tabs>
+        <Tab text="Pacientes" fx:id="tabPacientes"/>
+        <Tab text="Médicos" fx:id="tabMedicos"/>
+        <Tab text="Citas" fx:id="tabCitas"/>
+    </tabs>
+
+</TabPane>

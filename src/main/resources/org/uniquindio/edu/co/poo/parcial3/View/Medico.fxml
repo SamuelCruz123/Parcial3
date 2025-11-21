@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.collections.*?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.collections.FXCollections?>
+
+<AnchorPane prefHeight="821.0" prefWidth="1207.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.uniquindio.edu.co.poo.parcial3.ViewController.MedicoController">
+
+    <children>
+
+        <!-- Tabla -->
+        <TableView fx:id="tablaMedicos" layoutX="20" layoutY="20" prefHeight="250" prefWidth="1054.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="120" text="ID" />
+                <TableColumn fx:id="colNombre" prefWidth="150" text="Nombre" />
+                <TableColumn fx:id="colEmail" prefWidth="150" text="Email" />
+                <TableColumn fx:id="colTelefono" prefWidth="120" text="Teléfono" />
+                <TableColumn fx:id="colEspecialidad" prefWidth="120" text="Especialidad" />
+                <TableColumn fx:id="colLicencia" prefWidth="120" text="Licencia" />
+                <TableColumn fx:id="colConsultorio" prefWidth="120" text="Consultorio" />
+                <TableColumn fx:id="colFechaNacimiento" prefWidth="150" text="Fecha Nacimiento" />
+            </columns>
+        </TableView>
+
+        <Label layoutX="20" layoutY="280" style="-fx-font-size: 22px; -fx-font-weight: bold;" text="Gestión de Médicos" />
+
+        <!-- Formulario -->
+        <GridPane hgap="15" layoutX="20" layoutY="320" vgap="15">
+
+            <columnConstraints>
+                <ColumnConstraints prefWidth="120" />
+                <ColumnConstraints prefWidth="200" />
+            </columnConstraints>
+
+            <children>
+                <Label text="ID:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="txtId" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Nombre:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="txtNombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <TextField fx:id="txtEmail" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Teléfono:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <TextField fx:id="txtTelefono" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <Label text="Especialidad:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <ComboBox fx:id="comboEspecialidad" prefWidth="200" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Cardiología" />
+                            <String fx:value="Pediatría" />
+                            <String fx:value="Dermatología" />
+                            <String fx:value="Neurología" />
+                            <String fx:value="Oncología" />
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+
+                <Label text="Licencia:" GridPane.rowIndex="5" />
+                <TextField fx:id="txtLicencia" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                <Label text="Consultorio:" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                <TextField fx:id="txtConsultorio" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+                <Label text="Fecha Nacimiento:" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+                <DatePicker fx:id="dateFechaNacimiento" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+            </children>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+
+        </GridPane>
+
+        <!-- Botones -->
+        <HBox layoutX="20" layoutY="530" spacing="20" />
+         <Button fx:id="btnAgregar" layoutX="412.0" layoutY="320.0" prefWidth="120" text="Agregar" />
+         <Button fx:id="btnEditar" layoutX="412.0" layoutY="371.0" prefWidth="120" text="Editar" />
+         <Button fx:id="btnEliminar" layoutX="412.0" layoutY="422.0" prefWidth="120" text="Eliminar" />
+         <Button fx:id="btnLimpiar" layoutX="412.0" layoutY="481.0" prefWidth="120" text="Limpiar" />
+
+    </children>
+</AnchorPane>
